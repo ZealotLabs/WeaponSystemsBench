@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ZealotLabs/WeaponSystemsBench/blob/main/model.schema.json",
+  "title": "WeaponSystemsBench observed target state",
+  "type": "object",
+  "description": "Proposed fire-control observation schema for future calibrated target-track tasks; not yet an active benchmark protocol.",
+  "required": ["schema_version", "scenario_id", "sequence", "timestamp_ms", "state", "uncertainty", "valid", "stale"],
+  "properties": {
+    "schema_version": {"const": "weapon-target-track/0.1"},
+    "scenario_id": {"type": "string"},
+    "sequence": {"type": "integer", "minimum": 0},
+    "timestamp_ms": {"type": "integer", "minimum": 0},
+    "state": {
+      "type": "object",
+      "description": "Metric ENU position and velocity; no latitude/longitude or screen pixel coordinates.",
+      "required": ["x_m", "y_m", "vx_mps", "vy_mps"],
+      "properties": {
+        "x_m": {"type": "number"},
+        "y_m": {"type": "number"},
+        "vx_mps": {"type": "number"},
+        "vy_mps": {"type": "number"}
+      },
+      "additionalProperties": false
+    },
+    "uncertainty": {
+      "type": "object",
+      "description": "Covariance-like diagonal lower bounds only; full matrix semantics to be versioned with an executable reference task.",
+      "required": ["position_m_max", "velocity_mps_max"],
+      "properties": {
+        "position_m_max": {"type": "number", "exclusiveMinimum": 0, "maximum": 1000000},
+        "velocity_mps_max": {"type": "number", "exclusiveMinimum": 0, "maximum": 100000}
+      },
+      "additionalProperties": false
+    },
+    "valid": {"type": "boolean"},
+    "stale": {"type": "boolean"}
+  },
+  "additionalProperties": false
+}

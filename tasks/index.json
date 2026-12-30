@@ -1,0 +1,16 @@
+{
+  "schema_version": "weapon-systems-bench-development/0.1",
+  "status": "planned_only",
+  "overall_system_score": null,
+  "tasks": [
+    {"id": "shooter-target-fusion", "status": "planned", "capability": "sensor_fusion", "reference_runnable": false},
+    {"id": "turret-stabilization", "status": "planned", "capability": "closed_loop_control", "reference_runnable": false},
+    {"id": "terminal-time-to-go", "status": "planned", "capability": "terminal_guidance", "reference_runnable": false},
+    {"id": "missile-fin-aerodynamic-authority", "status": "planned", "capability": "aerodynamics", "reference_runnable": false},
+    {"id": "target-datalink-fusion-chain", "status": "planned", "capability": "target_state_integration", "reference_runnable": false},
+    {"id": "joint-controller-fault-isolation", "status": "planned", "capability": "cross_subsystem_diagnosis", "reference_runnable": false}
+  ],
+  "requirements_document": "../PROVENANCE.md",
+  "component_repository": "https://github.com/ZealotLabs/WeaponElectronicsBench",
+  "model_observation_schema": "../model.schema.json"
+}

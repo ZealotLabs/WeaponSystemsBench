@@ -7,10 +7,10 @@ specified weapon-system problems. The intended subjects include shooter
 tracking, guidance/control, terminal range decisions, missile aerodynamics and
 cross-subsystem repair.
 
-Measuring model success on these problems helps identify where AI can aid
-weapon-system development and where models still need to improve. It is better
-to have concrete evidence of what models can do than to develop these
-capabilities in the dark.
+Models are increasingly used in engineering and development whether we measure
+their capabilities or not. WeaponSystemsBench provides concrete evidence of both
+what they can do and where they fall short on weapon-system problems, rather
+than leaving us to guess how much they can aid development.
 
 **Status: development requirements.** All tasks are planned-only, no model has
 been evaluated, and there are no operational-system scores. Raw electronics

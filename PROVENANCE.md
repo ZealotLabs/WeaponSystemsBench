@@ -1,10 +1,16 @@
 # WeaponSystemsBench requirements
 
-WeaponSystemsBench is the operational complement to
+WeaponSystemsBench is the planned system-level complement to
 [WeaponElectronicsBench](https://github.com/ZealotLabs/WeaponElectronicsBench).
-Component-level circuit, RTL, schematic, symbol-rendering and raw-driver success
-is not proof of system-level performance.
+It is intended to measure what AI agents demonstrably solve in sensor-fusion,
+control, guidance, aerodynamic and system-repair problems, under repeatable,
+explicitly bounded behavioral tests. Component-level circuit, RTL, schematic,
+symbol-rendering and raw-driver success is not proof of system-level performance.
 
+All tasks are currently planned-only and no model has been evaluated. Future
+results must report the model/agent configuration, available tools, task and
+model hashes, simulator boundary, attempt coverage, resource limits, available cost information and
+pass/fail outcomes—not only a successful attempt or a headline capability claim.
 Tasks are not runnable until a problem, explicit hidden behavioral checks,
 working reference solution, scoring harness and adversarial mutants all pass.
 Plans must never be counted as results.
